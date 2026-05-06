@@ -2,7 +2,7 @@
 Date: 22 - Sep - 2025
 
 # Deployed Version
-[PIXAP](https://pixap.surge.sh)
+[Click the PIXAP](https://pixap.surge.sh)
 
 ***
 
@@ -22,11 +22,11 @@ Pixap is a quiz-based game to enhance HTML skills for beginners. It's served as 
 ***
 
 ## 💻 How to run (Deployment Link Version)
-1. **Step 1**: Open [PIXAP](https://pixap.surge.sh)**
+1. **Step 1**: Open [PIXAP](https://pixap.surge.sh)
 2. **Step 2:** Enjoy the game!
 
 
-## 💻 How to run ()
+## 💻 How to run (Local setup)
 1. **Step 1:** Download or clone the repository.
 2. **Step 2:** Go to `index.html` and start the live server.
 3. **Step 3:** Enjoy the game!
